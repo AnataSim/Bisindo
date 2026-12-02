@@ -1,0 +1,58 @@
+{
+  "expo": {
+    "name": "BISINDO Edge Translator",
+    "slug": "bisindo-edge-translator",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#090D16",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "BISINDO Edge Translator memerlukan akses kamera untuk menerjemahkan bahasa isyarat secara real-time."
+      }
+    },
+    "android": {
+      "package": "com.bisindo.edgetranslator",
+      "permissions": [
+        "android.permission.CAMERA"
+      ],
+      "adaptiveIcon": {
+        "backgroundColor": "#090D16",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "react-native-vision-camera",
+        {
+          "cameraPermissionText": "BISINDO Edge Translator memerlukan akses kamera untuk menerjemahkan bahasa isyarat secara real-time.",
+          "enableCodeScanner": false
+        }
+      ],
+      [
+        "expo-vision-camera-v4-mediapipe/plugin",
+        {
+          "numHands": 2,
+          "minDetectionConfidence": 0.6,
+          "minPresenceConfidence": 0.6,
+          "minTrackingConfidence": 0.6
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "BISINDO Edge Translator memerlukan akses kamera untuk Mode Python Bridge."
+        }
+      ],
+      "expo-sharing"
+    ]
+  }
+}

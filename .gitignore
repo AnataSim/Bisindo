@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Datasets & large downloaded models (keep tracked placeholders/weights as needed)
+python-ml/data/raw/
+python-ml/data/*.csv
+!python-ml/data/.gitkeep
+
+# Node / Expo / Native
+mobile-expo/node_modules/
+mobile-expo/.expo/
+mobile-expo/android/
+mobile-expo/ios/
+mobile-expo/dist/
+mobile-expo/*.jks
+mobile-expo/*.p8
+mobile-expo/*.p12
+mobile-expo/*.key
+mobile-expo/*.mobileprovision
+mobile-expo/*.orig.*
+mobile-expo/assets/hand_landmarker.task
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+*.log
